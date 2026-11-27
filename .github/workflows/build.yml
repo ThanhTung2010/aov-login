@@ -21,6 +21,8 @@ jobs:
             -O2 \
             -framework UIKit \
             -framework Foundation \
+            -framework QuartzCore \
+            -framework CoreGraphics \
             -install_name @rpath/AOVLoginGate.dylib \
             AOVLoginGate.m \
             -o AOVLoginGate.dylib
