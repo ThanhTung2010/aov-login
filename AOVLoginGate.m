@@ -4,6 +4,12 @@
 static NSString *const kAOVLoginURL = @"https://api.tung.bet/aov/login_aov.php";
 static NSString *const kAOVSavedKey = @"aov_standalone_saved_key";
 
+@class AOVLoginGateController;
+static BOOL gAOVLoginShown = NO;
+static BOOL gAOVAuthenticated = NO;
+static AOVLoginGateController *gAOVGateController = nil;
+static NSTimer *gAOVKeepFrontTimer = nil;
+
 @interface AOVLoginGateController : UIViewController <UITextFieldDelegate>
 @property (nonatomic, strong) UIWindow *gateWindow;
 @property (nonatomic, strong) UITextField *keyField;
@@ -222,11 +228,6 @@ static NSString *const kAOVSavedKey = @"aov_standalone_saved_key";
 }
 
 @end
-
-static BOOL gAOVLoginShown = NO;
-static BOOL gAOVAuthenticated = NO;
-static AOVLoginGateController *gAOVGateController = nil;
-static NSTimer *gAOVKeepFrontTimer = nil;
 
 static void aov_present_login_gate(void) {
     if (gAOVLoginShown || gAOVAuthenticated) return;
