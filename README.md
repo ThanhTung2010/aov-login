@@ -1,1 +1,3 @@
-bố mày làm login mấy thg ngu nhìn con cặc à chết đi
+1 login cho mod game cơ bản
+login cơ bản anticrack bằng 0
+chỉ để tích hợp vào login
